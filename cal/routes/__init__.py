@@ -2,6 +2,7 @@ from cal.routes.unified_calendar import UnifiedCalendarRoutes
 from cal.routes.booking import BookingRoutes
 from cal.routes.event_type import EventTypeRoutes
 from cal.routes.me import MeRoutes
+from cal.routes.schedules import ScheduleRoutes
 
 class Routes:
     """
@@ -14,3 +15,4 @@ class Routes:
         self.unified_calendar = UnifiedCalendarRoutes()
         self.event_type = EventTypeRoutes()
         self.me = MeRoutes()
+        self.schedule = ScheduleRoutes()

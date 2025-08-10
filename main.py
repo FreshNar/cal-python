@@ -165,3 +165,9 @@ cal = CalSDK(api_key="")
 # for link in calendar_links:
 #     print(f"Label: {link.label}, Link: {link.link}")
 
+## Schedules
+# schedules = cal.schedules.list()
+# print(schedules)
+# schedule = cal.schedules.get(scheduleId=1)
+# print(schedule)
+
