@@ -6,4 +6,4 @@
 | Event Types | ✅ | https://cal.com/docs/api-reference/v2/event-types/get-all-event-types
 | Event Types / Webhooks | ✅ | https://cal.com/docs/api-reference/v2/event-types-webhooks/get-all-webhooks
 | Me | ✅ | https://cal.com/docs/api-reference/v2/me/get-my-profile
-| Schedules | 🛠️ | https://cal.com/docs/api-reference/v2/schedules/get-all-schedules
+| Schedules | ✅ | https://cal.com/docs/api-reference/v2/schedules/get-all-schedules
